@@ -1,6 +1,9 @@
 # NeuroNetFlow
 A MATLAB-based software toolbox for integrated analysis of cerebrospinal fluid flow dynamics using phase-contrast MRI
 
+[![DOI](https://zenodo.org/badge/github/1137237502.svg)](https://doi.org/10.5281/zenodo.24783883)
+
+
 ## 1. Project Overview
 
 NeuroNetFlow is an open-source, GUI-based MATLAB software toolbox designed for the integrated analysis of cerebrospinal fluid (CSF) dynamics using phase-contrast MRI (PC-MRI) in combination with cardiorespiratory physiological signals.
